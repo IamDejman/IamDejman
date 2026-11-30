@@ -19,7 +19,7 @@
 | [Banyan Claims](https://banyanclaims.com) | Claims management platform |
 | [Osun Decides](https://github.com/IamDejman/osun-decides) | Polling-unit results for the 2026 Osun State governorship election |
 
-Full list with case studies: [ayodejieluwande.vercel.app](https://ayodejieluwande.vercel.app)
+Full list with case studies: [ayodejieluwande.com](https://ayodejieluwande.com)
 
 ## Stack
 
@@ -29,4 +29,4 @@ Built with Cursor, Claude Code, Codex, and Gemini. Product ops in Linear, Figma,
 
 ## Contact
 
-[Portfolio](https://ayodejieluwande.vercel.app) · [LinkedIn](https://linkedin.com/in/ayodejieluwande) · ayodejieluwande@gmail.com
+[Portfolio](https://ayodejieluwande.com) · [LinkedIn](https://linkedin.com/in/ayodejieluwande) · ayodejieluwande@gmail.com
